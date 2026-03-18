@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Developer & Engineer</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Your Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-code"></i>
+                <span>Portfolio</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" onclick="showSection('home')">Home</a></li>
+                <li><a href="#knowledge" class="nav-link" onclick="showSection('knowledge')">Knowledge</a></li>
+                <li><a href="#about" class="nav-link" onclick="showSection('about')">About Me</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="active">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        
+        <div class="home-container">
+            <div class="hero-content slide-up">
+                <h1>Hello, I'm a Developer & Electronics Engineer</h1>
+                <div class="subtitle">Building Digital & Physical Solutions</div>
+                <p>Welcome to my portfolio! I create innovative solutions bridging software and hardware. Explore my work in programming, embedded systems, and electronics design.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="showSection('about')">
+                        <i class="fas fa-user"></i> About Me
+                    </button>
+                    <button class="btn btn-secondary" onclick="showSection('knowledge')">
+                        <i class="fas fa-book"></i> My Blog
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="profile-card floating">
+                    <div class="profile-img">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Your Name</h3>
+                    <p>Full Stack Developer | Electronics Engineer</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="highlights">
+            <div class="highlight-card slide-up" style="animation-delay: 0.1s">
+                <div class="highlight-icon">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <h3>Electronics</h3>
+                <p>Embedded systems, PCB design, and IoT solutions with hands-on hardware experience.</p>
+            </div>
+            <div class="highlight-card slide-up" style="animation-delay: 0.2s">
+                <div class="highlight-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Programming</h3>
+                <p>Full-stack development with modern frameworks and languages for scalable applications.</p>
+            </div>
+            <div class="highlight-card slide-up" style="animation-delay: 0.3s">
+                <div class="highlight-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <h3>Innovation</h3>
+                <p>Combining software and hardware to create unique solutions for complex problems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Section - Blog posts will be loaded here -->
+    <section id="knowledge">
+        <div class="section-header">
+            <h2>Knowledge & Blog</h2>
+            <p>Sharing insights on programming, electronics, and technology. Explore my latest articles and tutorials.</p>
+        </div>
+
+        <!-- Blog Grid Container - JavaScript will populate this -->
+        <div class="blog-grid" id="blogGrid">
+            <!-- Blog posts will be inserted here by JavaScript -->
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <div class="about-container">
+            <aside class="about-sidebar">
+                <div class="about-vcard">
+                    <div class="about-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Your Name</h3>
+                    <div class="role">Developer & Engineer</div>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Your Location</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>email@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 234 567 890</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>www.yoursite.com</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="about-content">
+                <div class="about-section">
+                    <h3><i class="fas fa-user-circle"></i> Overview</h3>
+                    <p class="about-text">
+                        I am a passionate developer and electronics engineer with expertise in both software development and hardware design. 
+                        My journey began with a curiosity for how things work, leading me to pursue a career where I can bridge the gap between 
+                        digital and physical worlds. I specialize in creating integrated solutions that combine robust software applications 
+                        with custom hardware implementations.
+                    </p>
+                </div>
+
+                <div class="about-section">
+                    <h3><i class="fas fa-code"></i> Programming Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-laptop-code"></i> Languages</h4>
+                            <div class="skill-items">
+                                <div class="skill-item"><i class="fab fa-python"></i> Python</div>
+                                <div class="skill-item"><i class="fab fa-js"></i> JavaScript</div>
+                                <div class="skill-item"><i class="fab fa-html5"></i> HTML/CSS</div>
+                                <div class="skill-item"><i class="fas fa-c"></i> C/C++</div>
+                                <div class="skill-item"><i class="fab fa-java"></i> Java</div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-layer-group"></i> Frameworks</h4>
+                            <div class="skill-items">
+                                <div class="skill-item"><i class="fab fa-react"></i> React</div>
+                                <div class="skill-item"><i class="fab fa-node"></i> Node.js</div>
+                                <div class="skill-item"><i class="fas fa-flask"></i> Flask</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-section">
+                    <h3><i class="fas fa-microchip"></i> Electronics Abilities</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4><i class="fas fa-memory"></i> Microcontrollers</h4>
+                            <div class="skill-items">
+                                <div class="skill-item"><i class="fas fa-microchip"></i> Arduino</div>
+                                <div class="skill-item"><i class="fas fa-wifi"></i> ESP32</div>
+                                <div class="skill-item"><i class="fas fa-bolt"></i> Raspberry Pi</div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4><i class="fas fa-tools"></i> Design Tools</h4>
+                            <div class="skill-items">
+                                <div class="skill-item"><i class="fas fa-drafting-compass"></i> KiCad</div>
+                                <div class="skill-item"><i class="fas fa-cube"></i> Fusion 360</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
